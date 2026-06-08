@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #FFF8F6;
+  --rose-gold:  #D4A373;
+  --rose-deep:  #B8864A;
+  --soft-pink:  #F8EDEB;
+  --dark:       #1A1A1A;
+}
+
+*,*::before,*::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--background);
+  color: var(--dark);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* ── Custom selection color ── */
+::selection { background: rgba(212,163,115,0.22); color: #1A1A1A; }
+
+/* ── Thin custom scrollbar ── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--background); }
+::-webkit-scrollbar-thumb { background: rgba(212,163,115,0.35); border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(212,163,115,0.55); }
